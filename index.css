@@ -1,0 +1,46 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f8ff;   /* Light blue page background */
+  color: #333;
+}
+
+
+
+
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f8ff;   /* Light blue page background */
+  color: #333;
+}
+
+/* Ensure the popup stays on top of other content */
+.form-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1000; /* Overlay above the main content and navbar */
+}
+
+/* Form container */
+.form-container {
+  width: 900px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  color: #333;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 1001; /* Ensure the form container is above the overlay */
+  margin-top: 60px; /* Optional: space to avoid overlap with navbar */
+}
